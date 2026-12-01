@@ -1,5 +1,5 @@
 # Type: domain
-# Last Modified: 2026-11-26 11:41:15 UTC
+# Last Modified: 2026-12-01 20:06:48 UTC
 # Source:
 # - https://github.com/muink/route-list/blob/release/gfwlist.list
 payload:
@@ -809,6 +809,7 @@ payload:
 - '+.agro.hk'
 - '+.ai.dev'
 - '+.ai.studio'
+- '+.aicu.cc'
 - '+.aidc.com.tw'
 - '+.aihub.top'
 - '+.aiosearch.com'
@@ -1522,6 +1523,7 @@ payload:
 - '+.daliulian.org'
 - '+.danbooru.donmai.us'
 - '+.danke4china.net'
+- '+.danmakus.com'
 - '+.darmau.co'
 - '+.darpa.mil'
 - '+.darrenliuwei.com'
@@ -3852,6 +3854,7 @@ payload:
 - '+.southnews.com.tw'
 - '+.southpark.cc.com'
 - '+.sowers.org.hk'
+- '+.spacedesk.net'
 - '+.spaceforce.mil'
 - '+.spaces.hightail.com'
 - '+.spacex.com'
