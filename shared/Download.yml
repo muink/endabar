@@ -17,7 +17,6 @@ payload:
 # Youtube
 - DOMAIN-WILDCARD,*.ggpht.com
 - DOMAIN-WILDCARD,*.googlevideo.com
-- DOMAIN-WILDCARD,*.ytimg.com
 # Google-drive
 - DOMAIN-WILDCARD,*.googleusercontent.com
 # cloud.mail.ru
