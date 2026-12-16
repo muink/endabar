@@ -1,5 +1,5 @@
 # Type: ipcidr
-# Last Modified: 2026-12-11 18:51:27 UTC
+# Last Modified: 2026-12-16 13:50:15 UTC
 # Source:
 # - route-list: https://github.com/muink/route-list/blob/release/china_ipv4.txt
 # - route-list: https://github.com/muink/route-list/blob/release/china_ipv6.txt
@@ -4866,6 +4866,7 @@ payload:
 - '161.248.84.0/23'
 - '161.248.92.0/23'
 - '161.248.136.0/23'
+- '162.4.168.0/23'
 - '162.14.0.0/16'
 - '162.62.240.0/23'
 - '162.62.242.0/24'

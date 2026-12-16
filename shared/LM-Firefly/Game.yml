@@ -1,5 +1,5 @@
 # Type: classical
-# Last Modified: 2026-12-11 18:51:30 UTC
+# Last Modified: 2026-12-16 13:50:20 UTC
 # Source:
 # - https://github.com/LM-Firefly/Rules/tree/master/Game.list
 payload:
@@ -51,6 +51,8 @@ payload:
 - DOMAIN-SUFFIX,worldofwarcraft.com
 - DOMAIN-SUFFIX,wow.nosdn.127.net
 - DOMAIN-SUFFIX,wowchina.com
+- DOMAIN-SUFFIX,diablo.com
+- DOMAIN-SUFFIX,diablo4.com
   ## > EA
   ## >> Origin
 - DOMAIN-SUFFIX,origin.com
@@ -292,24 +294,27 @@ payload:
 - DOMAIN-SUFFIX,www4-static.gog-statics.com
   ## >> HoYoverse
 - DOMAIN-SUFFIX,hoyoverse.com
-  # >> 崩壞3
+  ## >> 崩壞3
 - DOMAIN-SUFFIX,honkaiimpact3.com
-  # >> 短网址
+  ## >> 短网址
 - DOMAIN-SUFFIX,hoyo.link
-  # >> HoYoLab
+  ## >> HoYoLab
 - DOMAIN-SUFFIX,hoyolab.com
-  # >> 绝区零
+  ## >> 绝区零
 - DOMAIN-SUFFIX,juequling.com
-  # >> n0va
+  ## >> n0va
 - DOMAIN-SUFFIX,n0vadesktop.com
-  # >> 未定事件簿
+  ## >> 未定事件簿
 - DOMAIN-SUFFIX,themisweeps.com
-  # >> 星穹鐵道
+  ## >> 星穹鐵道
 - DOMAIN-SUFFIX,honkaistarrail.com
 - DOMAIN-SUFFIX,starrails.com
-  # >> 原神
+  ## >> 原神
 - DOMAIN-SUFFIX,genshinimpact.com
-  ## >Nintendo
+- DOMAIN-SUFFIX,gog-services.com
+- DOMAIN-SUFFIX,gogalaxy.com
+- DOMAIN,gog-cdn-lumen.secure2.footprint.net
+  ## > Nintendo
 - DOMAIN-SUFFIX,100classicbooks.com
 - DOMAIN-SUFFIX,amiibo.com
 - DOMAIN-SUFFIX,ayudanintendo.com
@@ -444,6 +449,8 @@ payload:
 - DOMAIN-SUFFIX,wiivc.net
   ## >> Xenoblade Chronicles
 - DOMAIN-SUFFIX,xenoblade.com
+- DOMAIN-SUFFIX,nentindo.net
+- DOMAIN-SUFFIX,pokemon-unitepgame.com
   ## > OP
 - DOMAIN-SUFFIX,op.gg
 - DOMAIN-SUFFIX,opgg-static.akamaized.net
@@ -456,6 +463,7 @@ payload:
 - DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
 - DOMAIN-SUFFIX,omotenashi.cygames.jp
 - DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net
+- DOMAIN-SUFFIX,priconne-redive.jp
   ## > Riot
 - DOMAIN-SUFFIX,historyofdota.com
 - DOMAIN-SUFFIX,historyofdota.net
@@ -520,6 +528,8 @@ payload:
 - DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
 - DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
 - DOMAIN-SUFFIX,videos-rockstargames-com.akamaized.net
+- DOMAIN-SUFFIX,rockstarnorth.com
+- DOMAIN-SUFFIX,rsg.ms
   ## > Steam
 - DOMAIN-SUFFIX,fanatical.com
 - DOMAIN-SUFFIX,humblebundle.com
@@ -559,7 +569,7 @@ payload:
 - DOMAIN-SUFFIX,st.dl.bscstorage.net
 - DOMAIN-SUFFIX,st.dl.eccdnx.com
 - DOMAIN-SUFFIX,st.dl.pinyuncloud.com
-  ## >>  edgecast Download CDN
+  ## >> edgecast Download CDN
 - DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
   ## >> HIGHWINDS Download CDN
 - DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
@@ -592,6 +602,15 @@ payload:
 - DOMAIN-KEYWORD,steamstore
 - DOMAIN-KEYWORD,steamuserimages
 - DOMAIN-KEYWORD,steambroadcast
+- DOMAIN-SUFFIX,client-update.queniuqe.com
+- DOMAIN-SUFFIX,dota2.com
+- DOMAIN-SUFFIX,dota2.com.cn
+- DOMAIN-SUFFIX,gstore.val.manlaxy.com
+- DOMAIN-SUFFIX,steamchina.com
+- DOMAIN-SUFFIX,steamconnecttest.com
+- DOMAIN-SUFFIX,steamos.cloud
+- DOMAIN-SUFFIX,valve.net
+- DOMAIN,lv.queniujq.cn
   ## > UBI
 - DOMAIN-SUFFIX,ubi.com
 - DOMAIN-SUFFIX,ubisoft.com
@@ -600,6 +619,7 @@ payload:
 - DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com
 - DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com
 - DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com
+- DOMAIN-SUFFIX,ubisoftconnect.com
   ## > Xbox
 - DOMAIN-SUFFIX,forzamotorsport.net
 - DOMAIN-SUFFIX,forzaracingchampionship.com
@@ -639,4 +659,10 @@ payload:
 - DOMAIN-SUFFIX,bethesda.net
 - DOMAIN-SUFFIX,bethesdagamestudios.com
 - DOMAIN-SUFFIX,bethsoft.com
+- DOMAIN-SUFFIX,doom.com
+- DOMAIN-SUFFIX,elderscrolls.com
+- DOMAIN-SUFFIX,forza.net
+- DOMAIN-SUFFIX,minecraft-services.net
+- DOMAIN-SUFFIX,minecraftservices.com
+- DOMAIN-SUFFIX,xbox
 
