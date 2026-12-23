@@ -1,7 +1,7 @@
 # Type: classical
 payload:
 # Osu!
-- DOMAIN,assets.ppy.sh
+- DOMAIN,supacks.ppy.sh
 - DOMAIN-WILDCARD,bm*.ppy.sh
 # SteamDL.cname
 - DOMAIN,lancache.steamcontent.com

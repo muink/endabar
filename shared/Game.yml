@@ -1,6 +1,9 @@
 # Type: classical
 payload:
 # Osu!
+- DOMAIN,assets.ppy.sh
+- DOMAIN,b.ppy.sh
+- DOMAIN,c.ppy.sh
 - DOMAIN,osu.ppy.sh
 - DOMAIN,auth.ppy.sh
 - DOMAIN,notify.ppy.sh
