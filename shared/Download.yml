@@ -16,6 +16,7 @@ payload:
 - DOMAIN-WILDCARD,*.cdn.steampipe.steamcontent.com
 # Youtube
 - DOMAIN,youtubei.googleapis.com
+- DOMAIN,i.ytimg.com
 - DOMAIN-WILDCARD,*.ggpht.com
 - DOMAIN-WILDCARD,*.c.youtube.com
 - DOMAIN-WILDCARD,*.googlevideo.com
